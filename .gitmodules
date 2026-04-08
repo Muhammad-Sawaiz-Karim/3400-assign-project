@@ -1,0 +1,21 @@
+[submodule "3400-A1"]
+	path = 3400-A1
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A1
+[submodule "3400-A2"]
+	path = 3400-A2
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A2
+[submodule "3400-A3"]
+	path = 3400-A3
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A3
+[submodule "3400-A4"]
+	path = 3400-A4
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A4
+[submodule "3400-A5"]
+	path = 3400-A5
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A5
+[submodule "3400-A6"]
+	path = 3400-A6
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-A6
+[submodule "3400-project"]
+	path = 3400-project
+	url = https://github.com/Muhammad-Sawaiz-Karim/3400-project
